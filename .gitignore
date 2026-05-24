@@ -1,0 +1,24 @@
+# dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# environment variables — never commit secrets
+.env
+.env.local
+.env.*.local
+
+# system files
+.DS_Store
+Thumbs.db
+
+# editor
+.vscode/
+*.code-workspace
+
+# debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
