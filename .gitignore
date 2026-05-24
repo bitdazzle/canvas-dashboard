@@ -1,9 +1,13 @@
 # dependencies
 node_modules/
 
-# Next.js build output
+# Next.js / Vercel build output
 .next/
 out/
+.vercel/
+
+# Claude Code session data
+.claude/
 
 # environment variables — never commit secrets
 .env

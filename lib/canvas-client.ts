@@ -35,7 +35,6 @@ function buildCanvasUrl(pathname: string, params: Record<string, string | string
 async function canvasGet<T>(pathname: string, params?: Record<string, string | string[] | number | boolean | undefined>): Promise<T> {
   const response = await fetch(buildCanvasUrl(pathname, params), {
     headers: { Authorization: `Bearer ${getCanvasToken()}` },
-    next: { revalidate: 60 },
   });
 
   if (!response.ok) {
